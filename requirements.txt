@@ -1,0 +1,8 @@
+# torch
+opencv-python
+tqdm
+yacs
+json_tricks
+pycocotools
+scipy
+easydict
